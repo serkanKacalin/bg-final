@@ -1,0 +1,2488 @@
+[
+    {
+        "timestamp": "2026-06-10T20:12:40.088766",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 69.77080006618053,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9259535670280457,
+                "bbox": [
+                    421,
+                    306,
+                    603,
+                    629
+                ],
+                "area": 58549.44839669019
+            },
+            {
+                "class": "person",
+                "confidence": 0.9095159769058228,
+                "bbox": [
+                    350,
+                    156,
+                    506,
+                    595
+                ],
+                "area": 68783.4757578224
+            },
+            {
+                "class": "person",
+                "confidence": 0.9057101011276245,
+                "bbox": [
+                    5,
+                    297,
+                    236,
+                    639
+                ],
+                "area": 78748.03735997528
+            },
+            {
+                "class": "person",
+                "confidence": 0.8407087326049805,
+                "bbox": [
+                    152,
+                    172,
+                    266,
+                    582
+                ],
+                "area": 47120.88309833035
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5932567715644836,
+                "bbox": [
+                    36,
+                    603,
+                    95,
+                    639
+                ],
+                "area": 2154.101291075349
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:12:40.788443",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 178.2224178314209,
+        "total_objects_detected": 6,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9949796795845032,
+                "bbox": [
+                    151,
+                    168,
+                    279,
+                    606
+                ],
+                "area": 56050.83984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9948306679725647,
+                "bbox": [
+                    12,
+                    294,
+                    219,
+                    629
+                ],
+                "area": 69057.4765625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9910942912101746,
+                "bbox": [
+                    356,
+                    154,
+                    507,
+                    598
+                ],
+                "area": 66885.65625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9884768724441528,
+                "bbox": [
+                    426,
+                    308,
+                    599,
+                    621
+                ],
+                "area": 53958.7890625
+            },
+            {
+                "class": "vase",
+                "confidence": 0.3872927129268646,
+                "bbox": [
+                    337,
+                    393,
+                    359,
+                    437
+                ],
+                "area": 943.9673461914062
+            },
+            {
+                "class": "cup",
+                "confidence": 0.32903024554252625,
+                "bbox": [
+                    476,
+                    364,
+                    533,
+                    439
+                ],
+                "area": 4306.68408203125
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:12:55.293400",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 309.26479992922395,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.5854373574256897,
+                "bbox": [
+                    219,
+                    156,
+                    510,
+                    639
+                ],
+                "area": 140572.4754848322
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:12:55.414391",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 93.99795532226562,
+        "total_objects_detected": 9,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9805235266685486,
+                "bbox": [
+                    213,
+                    158,
+                    506,
+                    634
+                ],
+                "area": 139280.484375
+            },
+            {
+                "class": "person",
+                "confidence": 0.819462776184082,
+                "bbox": [
+                    460,
+                    454,
+                    507,
+                    532
+                ],
+                "area": 3655.6484375
+            },
+            {
+                "class": "sink",
+                "confidence": 0.6802143454551697,
+                "bbox": [
+                    553,
+                    465,
+                    636,
+                    504
+                ],
+                "area": 3202.20654296875
+            },
+            {
+                "class": "refrigerator",
+                "confidence": 0.4292090833187103,
+                "bbox": [
+                    36,
+                    49,
+                    580,
+                    626
+                ],
+                "area": 314037.71875
+            },
+            {
+                "class": "sink",
+                "confidence": 0.3440506160259247,
+                "bbox": [
+                    561,
+                    488,
+                    633,
+                    503
+                ],
+                "area": 1110.1527099609375
+            },
+            {
+                "class": "remote",
+                "confidence": 0.30440250039100647,
+                "bbox": [
+                    321,
+                    493,
+                    355,
+                    525
+                ],
+                "area": 1096.5404052734375
+            },
+            {
+                "class": "person",
+                "confidence": 0.28843626379966736,
+                "bbox": [
+                    280,
+                    156,
+                    432,
+                    494
+                ],
+                "area": 51207.01171875
+            },
+            {
+                "class": "baseball bat",
+                "confidence": 0.27502012252807617,
+                "bbox": [
+                    103,
+                    57,
+                    285,
+                    632
+                ],
+                "area": 104539.6328125
+            },
+            {
+                "class": "refrigerator",
+                "confidence": 0.2612760066986084,
+                "bbox": [
+                    274,
+                    80,
+                    548,
+                    609
+                ],
+                "area": 144913.328125
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:13:19.275932",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 376.6184999840334,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            },
+            {
+                "class": "person",
+                "confidence": 0.5494039058685303,
+                "bbox": [
+                    622,
+                    180,
+                    639,
+                    454
+                ],
+                "area": 4799.038250744343
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:13:19.373733",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.66257286071777,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            },
+            {
+                "class": "horse",
+                "confidence": 0.5093759894371033,
+                "bbox": [
+                    169,
+                    276,
+                    345,
+                    443
+                ],
+                "area": 29313.0546875
+            },
+            {
+                "class": "person",
+                "confidence": 0.493715763092041,
+                "bbox": [
+                    169,
+                    213,
+                    234,
+                    336
+                ],
+                "area": 7999.4755859375
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.4361664354801178,
+                "bbox": [
+                    145,
+                    230,
+                    186,
+                    322
+                ],
+                "area": 3752.1650390625
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:13:59.274087",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 312.7295000012964,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:13:59.372322",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 93.22476387023926,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:01.666028",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 205.3264999995008,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:01.823961",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 150.15888214111328,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:03.427308",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 74.66430007480085,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            },
+            {
+                "class": "person",
+                "confidence": 0.5494039058685303,
+                "bbox": [
+                    622,
+                    180,
+                    639,
+                    454
+                ],
+                "area": 4799.038250744343
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.178935706615448,
+                "bbox": [
+                    0,
+                    231,
+                    17,
+                    322
+                ],
+                "area": 1552.6892679922748
+            },
+            {
+                "class": "person",
+                "confidence": 0.1285736858844757,
+                "bbox": [
+                    0,
+                    231,
+                    17,
+                    322
+                ],
+                "area": 1626.4021212793887
+            },
+            {
+                "class": "horse",
+                "confidence": 0.10553049296140671,
+                "bbox": [
+                    158,
+                    304,
+                    345,
+                    437
+                ],
+                "area": 24844.16747326404
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:03.527952",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.63443946838379,
+        "total_objects_detected": 6,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            },
+            {
+                "class": "horse",
+                "confidence": 0.5093759894371033,
+                "bbox": [
+                    169,
+                    276,
+                    345,
+                    443
+                ],
+                "area": 29313.0546875
+            },
+            {
+                "class": "person",
+                "confidence": 0.493715763092041,
+                "bbox": [
+                    169,
+                    213,
+                    234,
+                    336
+                ],
+                "area": 7999.4755859375
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.4361664354801178,
+                "bbox": [
+                    145,
+                    230,
+                    186,
+                    322
+                ],
+                "area": 3752.1650390625
+            },
+            {
+                "class": "potted plant",
+                "confidence": 0.12298040837049484,
+                "bbox": [
+                    157,
+                    251,
+                    356,
+                    445
+                ],
+                "area": 38533.7109375
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.10868070274591446,
+                "bbox": [
+                    175,
+                    286,
+                    339,
+                    439
+                ],
+                "area": 25072.7109375
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:07.437647",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 350.44970002491027,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            },
+            {
+                "class": "person",
+                "confidence": 0.5494039058685303,
+                "bbox": [
+                    622,
+                    180,
+                    639,
+                    454
+                ],
+                "area": 4799.038250744343
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:07.536589",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.93270111083984,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            },
+            {
+                "class": "horse",
+                "confidence": 0.5093759894371033,
+                "bbox": [
+                    169,
+                    276,
+                    345,
+                    443
+                ],
+                "area": 29313.0546875
+            },
+            {
+                "class": "person",
+                "confidence": 0.493715763092041,
+                "bbox": [
+                    169,
+                    213,
+                    234,
+                    336
+                ],
+                "area": 7999.4755859375
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.4361664354801178,
+                "bbox": [
+                    145,
+                    230,
+                    186,
+                    322
+                ],
+                "area": 3752.1650390625
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:09.821902",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 218.47269998397678,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            },
+            {
+                "class": "person",
+                "confidence": 0.5494039058685303,
+                "bbox": [
+                    622,
+                    180,
+                    639,
+                    454
+                ],
+                "area": 4799.038250744343
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:09.920314",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.41151809692383,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            },
+            {
+                "class": "horse",
+                "confidence": 0.5093759894371033,
+                "bbox": [
+                    169,
+                    276,
+                    345,
+                    443
+                ],
+                "area": 29313.0546875
+            },
+            {
+                "class": "person",
+                "confidence": 0.493715763092041,
+                "bbox": [
+                    169,
+                    213,
+                    234,
+                    336
+                ],
+                "area": 7999.4755859375
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.4361664354801178,
+                "bbox": [
+                    145,
+                    230,
+                    186,
+                    322
+                ],
+                "area": 3752.1650390625
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:14.870775",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 286.4833999192342,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:14.968803",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 93.0333137512207,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:18.231593",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 266.041100025177,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            },
+            {
+                "class": "person",
+                "confidence": 0.5494039058685303,
+                "bbox": [
+                    622,
+                    180,
+                    639,
+                    454
+                ],
+                "area": 4799.038250744343
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:14:18.331216",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.49043464660645,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            },
+            {
+                "class": "horse",
+                "confidence": 0.5093759894371033,
+                "bbox": [
+                    169,
+                    276,
+                    345,
+                    443
+                ],
+                "area": 29313.0546875
+            },
+            {
+                "class": "person",
+                "confidence": 0.493715763092041,
+                "bbox": [
+                    169,
+                    213,
+                    234,
+                    336
+                ],
+                "area": 7999.4755859375
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.4361664354801178,
+                "bbox": [
+                    145,
+                    230,
+                    186,
+                    322
+                ],
+                "area": 3752.1650390625
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:16:13.237347",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 345.58409999590367,
+        "total_objects_detected": 3,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            },
+            {
+                "class": "person",
+                "confidence": 0.6010956168174744,
+                "bbox": [
+                    14,
+                    127,
+                    243,
+                    487
+                ],
+                "area": 82445.74021462956
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:16:13.337697",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 94.36726570129395,
+        "total_objects_detected": 7,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5923682451248169,
+                "bbox": [
+                    543,
+                    369,
+                    601,
+                    490
+                ],
+                "area": 6992.1865234375
+            },
+            {
+                "class": "book",
+                "confidence": 0.5892137289047241,
+                "bbox": [
+                    52,
+                    454,
+                    640,
+                    630
+                ],
+                "area": 102882.4765625
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:24.427348",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 324.58040001802146,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            },
+            {
+                "class": "person",
+                "confidence": 0.6010956168174744,
+                "bbox": [
+                    14,
+                    127,
+                    243,
+                    487
+                ],
+                "area": 82445.74021462956
+            },
+            {
+                "class": "scissors",
+                "confidence": 0.3783971667289734,
+                "bbox": [
+                    292,
+                    430,
+                    312,
+                    480
+                ],
+                "area": 1009.2584265470505
+            },
+            {
+                "class": "bed",
+                "confidence": 0.3268536329269409,
+                "bbox": [
+                    0,
+                    329,
+                    32,
+                    418
+                ],
+                "area": 2846.7464361209422
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:24.526424",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.96369552612305,
+        "total_objects_detected": 8,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5923682451248169,
+                "bbox": [
+                    543,
+                    369,
+                    601,
+                    490
+                ],
+                "area": 6992.1865234375
+            },
+            {
+                "class": "book",
+                "confidence": 0.5892137289047241,
+                "bbox": [
+                    52,
+                    454,
+                    640,
+                    630
+                ],
+                "area": 102882.4765625
+            },
+            {
+                "class": "boat",
+                "confidence": 0.2622835040092468,
+                "bbox": [
+                    0,
+                    383,
+                    640,
+                    628
+                ],
+                "area": 156355.0625
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:28.984674",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 365.1728000259027,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            },
+            {
+                "class": "person",
+                "confidence": 0.6010956168174744,
+                "bbox": [
+                    14,
+                    127,
+                    243,
+                    487
+                ],
+                "area": 82445.74021462956
+            },
+            {
+                "class": "scissors",
+                "confidence": 0.3783971667289734,
+                "bbox": [
+                    292,
+                    430,
+                    312,
+                    480
+                ],
+                "area": 1009.2584265470505
+            },
+            {
+                "class": "bed",
+                "confidence": 0.3268536329269409,
+                "bbox": [
+                    0,
+                    329,
+                    32,
+                    418
+                ],
+                "area": 2846.7464361209422
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:29.084603",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 93.78814697265625,
+        "total_objects_detected": 10,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5923682451248169,
+                "bbox": [
+                    543,
+                    369,
+                    601,
+                    490
+                ],
+                "area": 6992.1865234375
+            },
+            {
+                "class": "book",
+                "confidence": 0.5892137289047241,
+                "bbox": [
+                    52,
+                    454,
+                    640,
+                    630
+                ],
+                "area": 102882.4765625
+            },
+            {
+                "class": "boat",
+                "confidence": 0.2622835040092468,
+                "bbox": [
+                    0,
+                    383,
+                    640,
+                    628
+                ],
+                "area": 156355.0625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.2374558001756668,
+                "bbox": [
+                    301,
+                    430,
+                    314,
+                    456
+                ],
+                "area": 354.19354248046875
+            },
+            {
+                "class": "tie",
+                "confidence": 0.2188587337732315,
+                "bbox": [
+                    309,
+                    253,
+                    360,
+                    375
+                ],
+                "area": 6171.69775390625
+            }
+        ],
+        "small_objects_count": 2
+    },
+    {
+        "timestamp": "2026-06-10T20:16:32.376033",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 366.9027000432834,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            },
+            {
+                "class": "person",
+                "confidence": 0.6010956168174744,
+                "bbox": [
+                    14,
+                    127,
+                    243,
+                    487
+                ],
+                "area": 82445.74021462956
+            },
+            {
+                "class": "scissors",
+                "confidence": 0.3783971667289734,
+                "bbox": [
+                    292,
+                    430,
+                    312,
+                    480
+                ],
+                "area": 1009.2584265470505
+            },
+            {
+                "class": "bed",
+                "confidence": 0.3268536329269409,
+                "bbox": [
+                    0,
+                    329,
+                    32,
+                    418
+                ],
+                "area": 2846.7464361209422
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:32.484545",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 101.34744644165039,
+        "total_objects_detected": 12,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5923682451248169,
+                "bbox": [
+                    543,
+                    369,
+                    601,
+                    490
+                ],
+                "area": 6992.1865234375
+            },
+            {
+                "class": "book",
+                "confidence": 0.5892137289047241,
+                "bbox": [
+                    52,
+                    454,
+                    640,
+                    630
+                ],
+                "area": 102882.4765625
+            },
+            {
+                "class": "boat",
+                "confidence": 0.2622835040092468,
+                "bbox": [
+                    0,
+                    383,
+                    640,
+                    628
+                ],
+                "area": 156355.0625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.2374558001756668,
+                "bbox": [
+                    301,
+                    430,
+                    314,
+                    456
+                ],
+                "area": 354.19354248046875
+            },
+            {
+                "class": "tie",
+                "confidence": 0.2188587337732315,
+                "bbox": [
+                    309,
+                    253,
+                    360,
+                    375
+                ],
+                "area": 6171.69775390625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.18722723424434662,
+                "bbox": [
+                    291,
+                    439,
+                    306,
+                    479
+                ],
+                "area": 587.363525390625
+            },
+            {
+                "class": "chair",
+                "confidence": 0.15053904056549072,
+                "bbox": [
+                    465,
+                    367,
+                    598,
+                    488
+                ],
+                "area": 16043.546875
+            }
+        ],
+        "small_objects_count": 3
+    },
+    {
+        "timestamp": "2026-06-10T20:16:35.584529",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 255.88089996017516,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            },
+            {
+                "class": "person",
+                "confidence": 0.6010956168174744,
+                "bbox": [
+                    14,
+                    127,
+                    243,
+                    487
+                ],
+                "area": 82445.74021462956
+            },
+            {
+                "class": "scissors",
+                "confidence": 0.3783971667289734,
+                "bbox": [
+                    292,
+                    430,
+                    312,
+                    480
+                ],
+                "area": 1009.2584265470505
+            },
+            {
+                "class": "bed",
+                "confidence": 0.3268536329269409,
+                "bbox": [
+                    0,
+                    329,
+                    32,
+                    418
+                ],
+                "area": 2846.7464361209422
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:35.692478",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 94.82192993164062,
+        "total_objects_detected": 12,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5923682451248169,
+                "bbox": [
+                    543,
+                    369,
+                    601,
+                    490
+                ],
+                "area": 6992.1865234375
+            },
+            {
+                "class": "book",
+                "confidence": 0.5892137289047241,
+                "bbox": [
+                    52,
+                    454,
+                    640,
+                    630
+                ],
+                "area": 102882.4765625
+            },
+            {
+                "class": "boat",
+                "confidence": 0.2622835040092468,
+                "bbox": [
+                    0,
+                    383,
+                    640,
+                    628
+                ],
+                "area": 156355.0625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.2374558001756668,
+                "bbox": [
+                    301,
+                    430,
+                    314,
+                    456
+                ],
+                "area": 354.19354248046875
+            },
+            {
+                "class": "tie",
+                "confidence": 0.2188587337732315,
+                "bbox": [
+                    309,
+                    253,
+                    360,
+                    375
+                ],
+                "area": 6171.69775390625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.18722723424434662,
+                "bbox": [
+                    291,
+                    439,
+                    306,
+                    479
+                ],
+                "area": 587.363525390625
+            },
+            {
+                "class": "chair",
+                "confidence": 0.15053904056549072,
+                "bbox": [
+                    465,
+                    367,
+                    598,
+                    488
+                ],
+                "area": 16043.546875
+            }
+        ],
+        "small_objects_count": 3
+    },
+    {
+        "timestamp": "2026-06-10T20:16:37.985555",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 199.2178000509739,
+        "total_objects_detected": 3,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            },
+            {
+                "class": "person",
+                "confidence": 0.6010956168174744,
+                "bbox": [
+                    14,
+                    127,
+                    243,
+                    487
+                ],
+                "area": 82445.74021462956
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:16:38.099583",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 101.0282039642334,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:46.619456",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 317.99769995268434,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:16:46.718474",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 91.02010726928711,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:48.977844",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 211.7819000268355,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:16:49.076576",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.46206283569336,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:52.375737",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 352.28690004441887,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:16:52.475042",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.14091300964355,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:53.799152",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 63.8393999543041,
+        "total_objects_detected": 3,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            },
+            {
+                "class": "person",
+                "confidence": 0.6010956168174744,
+                "bbox": [
+                    14,
+                    127,
+                    243,
+                    487
+                ],
+                "area": 82445.74021462956
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T20:16:53.892622",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 85.31618118286133,
+        "total_objects_detected": 7,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5923682451248169,
+                "bbox": [
+                    543,
+                    369,
+                    601,
+                    490
+                ],
+                "area": 6992.1865234375
+            },
+            {
+                "class": "book",
+                "confidence": 0.5892137289047241,
+                "bbox": [
+                    52,
+                    454,
+                    640,
+                    630
+                ],
+                "area": 102882.4765625
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:56.731714",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 271.9301999313757,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9479715824127197,
+                "bbox": [
+                    406,
+                    131,
+                    639,
+                    491
+                ],
+                "area": 83717.97967436165
+            },
+            {
+                "class": "person",
+                "confidence": 0.942568838596344,
+                "bbox": [
+                    220,
+                    160,
+                    436,
+                    474
+                ],
+                "area": 67800.45597074274
+            },
+            {
+                "class": "person",
+                "confidence": 0.6010956168174744,
+                "bbox": [
+                    14,
+                    127,
+                    243,
+                    487
+                ],
+                "area": 82445.74021462956
+            },
+            {
+                "class": "scissors",
+                "confidence": 0.3783971667289734,
+                "bbox": [
+                    292,
+                    430,
+                    312,
+                    480
+                ],
+                "area": 1009.2584265470505
+            },
+            {
+                "class": "bed",
+                "confidence": 0.3268536329269409,
+                "bbox": [
+                    0,
+                    329,
+                    32,
+                    418
+                ],
+                "area": 2846.7464361209422
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T20:16:56.842564",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 102.7364730834961,
+        "total_objects_detected": 7,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9988753199577332,
+                "bbox": [
+                    404,
+                    127,
+                    630,
+                    490
+                ],
+                "area": 81780.0390625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9985617995262146,
+                "bbox": [
+                    225,
+                    158,
+                    439,
+                    480
+                ],
+                "area": 68882.625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9982699155807495,
+                "bbox": [
+                    19,
+                    126,
+                    266,
+                    484
+                ],
+                "area": 88354.40625
+            },
+            {
+                "class": "knife",
+                "confidence": 0.9377949833869934,
+                "bbox": [
+                    293,
+                    428,
+                    311,
+                    480
+                ],
+                "area": 927.2482299804688
+            },
+            {
+                "class": "dining table",
+                "confidence": 0.7951762080192566,
+                "bbox": [
+                    0,
+                    438,
+                    640,
+                    630
+                ],
+                "area": 122936.234375
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5923682451248169,
+                "bbox": [
+                    543,
+                    369,
+                    601,
+                    490
+                ],
+                "area": 6992.1865234375
+            },
+            {
+                "class": "book",
+                "confidence": 0.5892137289047241,
+                "bbox": [
+                    52,
+                    454,
+                    640,
+                    630
+                ],
+                "area": 102882.4765625
+            }
+        ],
+        "small_objects_count": 1
+    }
+]

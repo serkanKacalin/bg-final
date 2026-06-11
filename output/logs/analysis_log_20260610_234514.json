@@ -1,0 +1,2972 @@
+[
+    {
+        "timestamp": "2026-06-10T23:45:34.845045",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 69.63220005854964,
+        "total_objects_detected": 6,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8585242033004761,
+                "bbox": [
+                    140,
+                    65,
+                    421,
+                    639
+                ],
+                "area": 161302.66967411712
+            },
+            {
+                "class": "person",
+                "confidence": 0.7204806804656982,
+                "bbox": [
+                    177,
+                    72,
+                    258,
+                    345
+                ],
+                "area": 22290.548451967537
+            },
+            {
+                "class": "person",
+                "confidence": 0.6578265428543091,
+                "bbox": [
+                    422,
+                    42,
+                    549,
+                    571
+                ],
+                "area": 67467.00248783827
+            },
+            {
+                "class": "person",
+                "confidence": 0.6095686554908752,
+                "bbox": [
+                    573,
+                    56,
+                    639,
+                    638
+                ],
+                "area": 38191.73080474138
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.5511592626571655,
+                "bbox": [
+                    230,
+                    242,
+                    354,
+                    363
+                ],
+                "area": 15011.203233662993
+            },
+            {
+                "class": "person",
+                "confidence": 0.3672841191291809,
+                "bbox": [
+                    597,
+                    58,
+                    639,
+                    496
+                ],
+                "area": 18612.02002130449
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:45:37.493560",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 1704.0233612060547,
+        "total_objects_detected": 21,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9856422543525696,
+                "bbox": [
+                    167,
+                    65,
+                    420,
+                    635
+                ],
+                "area": 144345.296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9834328889846802,
+                "bbox": [
+                    180,
+                    74,
+                    254,
+                    347
+                ],
+                "area": 20201.1796875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9684534072875977,
+                "bbox": [
+                    417,
+                    27,
+                    544,
+                    511
+                ],
+                "area": 61475.8984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9249609708786011,
+                "bbox": [
+                    529,
+                    40,
+                    630,
+                    560
+                ],
+                "area": 52237.01953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.8109990954399109,
+                "bbox": [
+                    328,
+                    27,
+                    393,
+                    249
+                ],
+                "area": 14299.751953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.7775070667266846,
+                "bbox": [
+                    288,
+                    45,
+                    322,
+                    79
+                ],
+                "area": 1125.03857421875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7516589760780334,
+                "bbox": [
+                    569,
+                    69,
+                    638,
+                    627
+                ],
+                "area": 38549.9296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7317190170288086,
+                "bbox": [
+                    459,
+                    18,
+                    605,
+                    558
+                ],
+                "area": 78951.609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.7226879000663757,
+                "bbox": [
+                    598,
+                    51,
+                    640,
+                    476
+                ],
+                "area": 17528.7265625
+            },
+            {
+                "class": "person",
+                "confidence": 0.592288076877594,
+                "bbox": [
+                    51,
+                    78,
+                    162,
+                    408
+                ],
+                "area": 36506.26953125
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.5798304677009583,
+                "bbox": [
+                    193,
+                    347,
+                    280,
+                    470
+                ],
+                "area": 10652.2890625
+            },
+            {
+                "class": "person",
+                "confidence": 0.48299112915992737,
+                "bbox": [
+                    196,
+                    67,
+                    379,
+                    419
+                ],
+                "area": 64212.0703125
+            },
+            {
+                "class": "baseball glove",
+                "confidence": 0.46103522181510925,
+                "bbox": [
+                    136,
+                    339,
+                    290,
+                    494
+                ],
+                "area": 23877.998046875
+            },
+            {
+                "class": "person",
+                "confidence": 0.389348566532135,
+                "bbox": [
+                    332,
+                    18,
+                    429,
+                    388
+                ],
+                "area": 35904.04296875
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.35555994510650635,
+                "bbox": [
+                    442,
+                    106,
+                    491,
+                    200
+                ],
+                "area": 4553.75244140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.3453219532966614,
+                "bbox": [
+                    384,
+                    26,
+                    469,
+                    468
+                ],
+                "area": 37541.9140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.32647383213043213,
+                "bbox": [
+                    531,
+                    92,
+                    610,
+                    372
+                ],
+                "area": 22307.65625
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.30532100796699524,
+                "bbox": [
+                    247,
+                    223,
+                    374,
+                    392
+                ],
+                "area": 21449.11328125
+            },
+            {
+                "class": "person",
+                "confidence": 0.2617146670818329,
+                "bbox": [
+                    170,
+                    73,
+                    311,
+                    364
+                ],
+                "area": 41325.39453125
+            },
+            {
+                "class": "person",
+                "confidence": 0.25953882932662964,
+                "bbox": [
+                    414,
+                    40,
+                    482,
+                    346
+                ],
+                "area": 20745.642578125
+            },
+            {
+                "class": "person",
+                "confidence": 0.2565491199493408,
+                "bbox": [
+                    139,
+                    103,
+                    276,
+                    608
+                ],
+                "area": 69173.5234375
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:47:55.750641",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 267.347100074403,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8585242033004761,
+                "bbox": [
+                    140,
+                    65,
+                    421,
+                    639
+                ],
+                "area": 161302.66967411712
+            },
+            {
+                "class": "person",
+                "confidence": 0.7204806804656982,
+                "bbox": [
+                    177,
+                    72,
+                    258,
+                    345
+                ],
+                "area": 22290.548451967537
+            },
+            {
+                "class": "person",
+                "confidence": 0.6578265428543091,
+                "bbox": [
+                    422,
+                    42,
+                    549,
+                    571
+                ],
+                "area": 67467.00248783827
+            },
+            {
+                "class": "person",
+                "confidence": 0.6095686554908752,
+                "bbox": [
+                    573,
+                    56,
+                    639,
+                    638
+                ],
+                "area": 38191.73080474138
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:47:55.849644",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 93.00923347473145,
+        "total_objects_detected": 9,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9856422543525696,
+                "bbox": [
+                    167,
+                    65,
+                    420,
+                    635
+                ],
+                "area": 144345.296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9834328889846802,
+                "bbox": [
+                    180,
+                    74,
+                    254,
+                    347
+                ],
+                "area": 20201.1796875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9684534072875977,
+                "bbox": [
+                    417,
+                    27,
+                    544,
+                    511
+                ],
+                "area": 61475.8984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9249609708786011,
+                "bbox": [
+                    529,
+                    40,
+                    630,
+                    560
+                ],
+                "area": 52237.01953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.8109990954399109,
+                "bbox": [
+                    328,
+                    27,
+                    393,
+                    249
+                ],
+                "area": 14299.751953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.7775070667266846,
+                "bbox": [
+                    288,
+                    45,
+                    322,
+                    79
+                ],
+                "area": 1125.03857421875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7516589760780334,
+                "bbox": [
+                    569,
+                    69,
+                    638,
+                    627
+                ],
+                "area": 38549.9296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7317190170288086,
+                "bbox": [
+                    459,
+                    18,
+                    605,
+                    558
+                ],
+                "area": 78951.609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.7226879000663757,
+                "bbox": [
+                    598,
+                    51,
+                    640,
+                    476
+                ],
+                "area": 17528.7265625
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:47:58.697587",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 272.53299998119473,
+        "total_objects_detected": 6,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8585242033004761,
+                "bbox": [
+                    140,
+                    65,
+                    421,
+                    639
+                ],
+                "area": 161302.66967411712
+            },
+            {
+                "class": "person",
+                "confidence": 0.7204806804656982,
+                "bbox": [
+                    177,
+                    72,
+                    258,
+                    345
+                ],
+                "area": 22290.548451967537
+            },
+            {
+                "class": "person",
+                "confidence": 0.6578265428543091,
+                "bbox": [
+                    422,
+                    42,
+                    549,
+                    571
+                ],
+                "area": 67467.00248783827
+            },
+            {
+                "class": "person",
+                "confidence": 0.6095686554908752,
+                "bbox": [
+                    573,
+                    56,
+                    639,
+                    638
+                ],
+                "area": 38191.73080474138
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.5511592626571655,
+                "bbox": [
+                    230,
+                    242,
+                    354,
+                    363
+                ],
+                "area": 15011.203233662993
+            },
+            {
+                "class": "person",
+                "confidence": 0.3672841191291809,
+                "bbox": [
+                    597,
+                    58,
+                    639,
+                    496
+                ],
+                "area": 18612.02002130449
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:47:58.796586",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.99778938293457,
+        "total_objects_detected": 18,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9856422543525696,
+                "bbox": [
+                    167,
+                    65,
+                    420,
+                    635
+                ],
+                "area": 144345.296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9834328889846802,
+                "bbox": [
+                    180,
+                    74,
+                    254,
+                    347
+                ],
+                "area": 20201.1796875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9684534072875977,
+                "bbox": [
+                    417,
+                    27,
+                    544,
+                    511
+                ],
+                "area": 61475.8984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9249609708786011,
+                "bbox": [
+                    529,
+                    40,
+                    630,
+                    560
+                ],
+                "area": 52237.01953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.8109990954399109,
+                "bbox": [
+                    328,
+                    27,
+                    393,
+                    249
+                ],
+                "area": 14299.751953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.7775070667266846,
+                "bbox": [
+                    288,
+                    45,
+                    322,
+                    79
+                ],
+                "area": 1125.03857421875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7516589760780334,
+                "bbox": [
+                    569,
+                    69,
+                    638,
+                    627
+                ],
+                "area": 38549.9296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7317190170288086,
+                "bbox": [
+                    459,
+                    18,
+                    605,
+                    558
+                ],
+                "area": 78951.609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.7226879000663757,
+                "bbox": [
+                    598,
+                    51,
+                    640,
+                    476
+                ],
+                "area": 17528.7265625
+            },
+            {
+                "class": "person",
+                "confidence": 0.592288076877594,
+                "bbox": [
+                    51,
+                    78,
+                    162,
+                    408
+                ],
+                "area": 36506.26953125
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.5798304677009583,
+                "bbox": [
+                    193,
+                    347,
+                    280,
+                    470
+                ],
+                "area": 10652.2890625
+            },
+            {
+                "class": "person",
+                "confidence": 0.48299112915992737,
+                "bbox": [
+                    196,
+                    67,
+                    379,
+                    419
+                ],
+                "area": 64212.0703125
+            },
+            {
+                "class": "baseball glove",
+                "confidence": 0.46103522181510925,
+                "bbox": [
+                    136,
+                    339,
+                    290,
+                    494
+                ],
+                "area": 23877.998046875
+            },
+            {
+                "class": "person",
+                "confidence": 0.389348566532135,
+                "bbox": [
+                    332,
+                    18,
+                    429,
+                    388
+                ],
+                "area": 35904.04296875
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.35555994510650635,
+                "bbox": [
+                    442,
+                    106,
+                    491,
+                    200
+                ],
+                "area": 4553.75244140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.3453219532966614,
+                "bbox": [
+                    384,
+                    26,
+                    469,
+                    468
+                ],
+                "area": 37541.9140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.32647383213043213,
+                "bbox": [
+                    531,
+                    92,
+                    610,
+                    372
+                ],
+                "area": 22307.65625
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.30532100796699524,
+                "bbox": [
+                    247,
+                    223,
+                    374,
+                    392
+                ],
+                "area": 21449.11328125
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:00.458448",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 66.33380008861423,
+        "total_objects_detected": 8,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8585242033004761,
+                "bbox": [
+                    140,
+                    65,
+                    421,
+                    639
+                ],
+                "area": 161302.66967411712
+            },
+            {
+                "class": "person",
+                "confidence": 0.7204806804656982,
+                "bbox": [
+                    177,
+                    72,
+                    258,
+                    345
+                ],
+                "area": 22290.548451967537
+            },
+            {
+                "class": "person",
+                "confidence": 0.6578265428543091,
+                "bbox": [
+                    422,
+                    42,
+                    549,
+                    571
+                ],
+                "area": 67467.00248783827
+            },
+            {
+                "class": "person",
+                "confidence": 0.6095686554908752,
+                "bbox": [
+                    573,
+                    56,
+                    639,
+                    638
+                ],
+                "area": 38191.73080474138
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.5511592626571655,
+                "bbox": [
+                    230,
+                    242,
+                    354,
+                    363
+                ],
+                "area": 15011.203233662993
+            },
+            {
+                "class": "person",
+                "confidence": 0.3672841191291809,
+                "bbox": [
+                    597,
+                    58,
+                    639,
+                    496
+                ],
+                "area": 18612.02002130449
+            },
+            {
+                "class": "person",
+                "confidence": 0.22847674787044525,
+                "bbox": [
+                    329,
+                    31,
+                    388,
+                    268
+                ],
+                "area": 13829.09551678598
+            },
+            {
+                "class": "person",
+                "confidence": 0.2098473608493805,
+                "bbox": [
+                    330,
+                    28,
+                    421,
+                    275
+                ],
+                "area": 22452.166742920876
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:00.553441",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 88.00029754638672,
+        "total_objects_detected": 25,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9856422543525696,
+                "bbox": [
+                    167,
+                    65,
+                    420,
+                    635
+                ],
+                "area": 144345.296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9834328889846802,
+                "bbox": [
+                    180,
+                    74,
+                    254,
+                    347
+                ],
+                "area": 20201.1796875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9684534072875977,
+                "bbox": [
+                    417,
+                    27,
+                    544,
+                    511
+                ],
+                "area": 61475.8984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9249609708786011,
+                "bbox": [
+                    529,
+                    40,
+                    630,
+                    560
+                ],
+                "area": 52237.01953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.8109990954399109,
+                "bbox": [
+                    328,
+                    27,
+                    393,
+                    249
+                ],
+                "area": 14299.751953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.7775070667266846,
+                "bbox": [
+                    288,
+                    45,
+                    322,
+                    79
+                ],
+                "area": 1125.03857421875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7516589760780334,
+                "bbox": [
+                    569,
+                    69,
+                    638,
+                    627
+                ],
+                "area": 38549.9296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7317190170288086,
+                "bbox": [
+                    459,
+                    18,
+                    605,
+                    558
+                ],
+                "area": 78951.609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.7226879000663757,
+                "bbox": [
+                    598,
+                    51,
+                    640,
+                    476
+                ],
+                "area": 17528.7265625
+            },
+            {
+                "class": "person",
+                "confidence": 0.592288076877594,
+                "bbox": [
+                    51,
+                    78,
+                    162,
+                    408
+                ],
+                "area": 36506.26953125
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.5798304677009583,
+                "bbox": [
+                    193,
+                    347,
+                    280,
+                    470
+                ],
+                "area": 10652.2890625
+            },
+            {
+                "class": "person",
+                "confidence": 0.48299112915992737,
+                "bbox": [
+                    196,
+                    67,
+                    379,
+                    419
+                ],
+                "area": 64212.0703125
+            },
+            {
+                "class": "baseball glove",
+                "confidence": 0.46103522181510925,
+                "bbox": [
+                    136,
+                    339,
+                    290,
+                    494
+                ],
+                "area": 23877.998046875
+            },
+            {
+                "class": "person",
+                "confidence": 0.389348566532135,
+                "bbox": [
+                    332,
+                    18,
+                    429,
+                    388
+                ],
+                "area": 35904.04296875
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.35555994510650635,
+                "bbox": [
+                    442,
+                    106,
+                    491,
+                    200
+                ],
+                "area": 4553.75244140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.3453219532966614,
+                "bbox": [
+                    384,
+                    26,
+                    469,
+                    468
+                ],
+                "area": 37541.9140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.32647383213043213,
+                "bbox": [
+                    531,
+                    92,
+                    610,
+                    372
+                ],
+                "area": 22307.65625
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.30532100796699524,
+                "bbox": [
+                    247,
+                    223,
+                    374,
+                    392
+                ],
+                "area": 21449.11328125
+            },
+            {
+                "class": "person",
+                "confidence": 0.2617146670818329,
+                "bbox": [
+                    170,
+                    73,
+                    311,
+                    364
+                ],
+                "area": 41325.39453125
+            },
+            {
+                "class": "person",
+                "confidence": 0.25953882932662964,
+                "bbox": [
+                    414,
+                    40,
+                    482,
+                    346
+                ],
+                "area": 20745.642578125
+            },
+            {
+                "class": "person",
+                "confidence": 0.2565491199493408,
+                "bbox": [
+                    139,
+                    103,
+                    276,
+                    608
+                ],
+                "area": 69173.5234375
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.2300405204296112,
+                "bbox": [
+                    219,
+                    378,
+                    278,
+                    464
+                ],
+                "area": 5042.099609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.22854436933994293,
+                "bbox": [
+                    299,
+                    20,
+                    475,
+                    516
+                ],
+                "area": 87223.328125
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.2228943258523941,
+                "bbox": [
+                    250,
+                    216,
+                    418,
+                    623
+                ],
+                "area": 68238.984375
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.22031338512897491,
+                "bbox": [
+                    223,
+                    349,
+                    271,
+                    430
+                ],
+                "area": 3880.3310546875
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:03.719249",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 242.61259997729212,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8585242033004761,
+                "bbox": [
+                    140,
+                    65,
+                    421,
+                    639
+                ],
+                "area": 161302.66967411712
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:03.819221",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.00000762939453,
+        "total_objects_detected": 7,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9856422543525696,
+                "bbox": [
+                    167,
+                    65,
+                    420,
+                    635
+                ],
+                "area": 144345.296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9834328889846802,
+                "bbox": [
+                    180,
+                    74,
+                    254,
+                    347
+                ],
+                "area": 20201.1796875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9684534072875977,
+                "bbox": [
+                    417,
+                    27,
+                    544,
+                    511
+                ],
+                "area": 61475.8984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9249609708786011,
+                "bbox": [
+                    529,
+                    40,
+                    630,
+                    560
+                ],
+                "area": 52237.01953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.8109990954399109,
+                "bbox": [
+                    328,
+                    27,
+                    393,
+                    249
+                ],
+                "area": 14299.751953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.7775070667266846,
+                "bbox": [
+                    288,
+                    45,
+                    322,
+                    79
+                ],
+                "area": 1125.03857421875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7516589760780334,
+                "bbox": [
+                    569,
+                    69,
+                    638,
+                    627
+                ],
+                "area": 38549.9296875
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:06.289474",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 250.96789991948754,
+        "total_objects_detected": 6,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8585242033004761,
+                "bbox": [
+                    140,
+                    65,
+                    421,
+                    639
+                ],
+                "area": 161302.66967411712
+            },
+            {
+                "class": "person",
+                "confidence": 0.7204806804656982,
+                "bbox": [
+                    177,
+                    72,
+                    258,
+                    345
+                ],
+                "area": 22290.548451967537
+            },
+            {
+                "class": "person",
+                "confidence": 0.6578265428543091,
+                "bbox": [
+                    422,
+                    42,
+                    549,
+                    571
+                ],
+                "area": 67467.00248783827
+            },
+            {
+                "class": "person",
+                "confidence": 0.6095686554908752,
+                "bbox": [
+                    573,
+                    56,
+                    639,
+                    638
+                ],
+                "area": 38191.73080474138
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.5511592626571655,
+                "bbox": [
+                    230,
+                    242,
+                    354,
+                    363
+                ],
+                "area": 15011.203233662993
+            },
+            {
+                "class": "person",
+                "confidence": 0.3672841191291809,
+                "bbox": [
+                    597,
+                    58,
+                    639,
+                    496
+                ],
+                "area": 18612.02002130449
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:06.387688",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.24057197570801,
+        "total_objects_detected": 18,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9856422543525696,
+                "bbox": [
+                    167,
+                    65,
+                    420,
+                    635
+                ],
+                "area": 144345.296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9834328889846802,
+                "bbox": [
+                    180,
+                    74,
+                    254,
+                    347
+                ],
+                "area": 20201.1796875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9684534072875977,
+                "bbox": [
+                    417,
+                    27,
+                    544,
+                    511
+                ],
+                "area": 61475.8984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9249609708786011,
+                "bbox": [
+                    529,
+                    40,
+                    630,
+                    560
+                ],
+                "area": 52237.01953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.8109990954399109,
+                "bbox": [
+                    328,
+                    27,
+                    393,
+                    249
+                ],
+                "area": 14299.751953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.7775070667266846,
+                "bbox": [
+                    288,
+                    45,
+                    322,
+                    79
+                ],
+                "area": 1125.03857421875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7516589760780334,
+                "bbox": [
+                    569,
+                    69,
+                    638,
+                    627
+                ],
+                "area": 38549.9296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7317190170288086,
+                "bbox": [
+                    459,
+                    18,
+                    605,
+                    558
+                ],
+                "area": 78951.609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.7226879000663757,
+                "bbox": [
+                    598,
+                    51,
+                    640,
+                    476
+                ],
+                "area": 17528.7265625
+            },
+            {
+                "class": "person",
+                "confidence": 0.592288076877594,
+                "bbox": [
+                    51,
+                    78,
+                    162,
+                    408
+                ],
+                "area": 36506.26953125
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.5798304677009583,
+                "bbox": [
+                    193,
+                    347,
+                    280,
+                    470
+                ],
+                "area": 10652.2890625
+            },
+            {
+                "class": "person",
+                "confidence": 0.48299112915992737,
+                "bbox": [
+                    196,
+                    67,
+                    379,
+                    419
+                ],
+                "area": 64212.0703125
+            },
+            {
+                "class": "baseball glove",
+                "confidence": 0.46103522181510925,
+                "bbox": [
+                    136,
+                    339,
+                    290,
+                    494
+                ],
+                "area": 23877.998046875
+            },
+            {
+                "class": "person",
+                "confidence": 0.389348566532135,
+                "bbox": [
+                    332,
+                    18,
+                    429,
+                    388
+                ],
+                "area": 35904.04296875
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.35555994510650635,
+                "bbox": [
+                    442,
+                    106,
+                    491,
+                    200
+                ],
+                "area": 4553.75244140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.3453219532966614,
+                "bbox": [
+                    384,
+                    26,
+                    469,
+                    468
+                ],
+                "area": 37541.9140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.32647383213043213,
+                "bbox": [
+                    531,
+                    92,
+                    610,
+                    372
+                ],
+                "area": 22307.65625
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.30532100796699524,
+                "bbox": [
+                    247,
+                    223,
+                    374,
+                    392
+                ],
+                "area": 21449.11328125
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:11.260143",
+        "image_id": "video_stream",
+        "model_architecture": "Mask R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 517.634391784668,
+        "total_objects_detected": 16,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9938919544219971,
+                "bbox": [
+                    141,
+                    69,
+                    415,
+                    633
+                ],
+                "area": 154915.28125
+            },
+            {
+                "class": "person",
+                "confidence": 0.9860645532608032,
+                "bbox": [
+                    178,
+                    68,
+                    253,
+                    353
+                ],
+                "area": 21449.0234375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9789285659790039,
+                "bbox": [
+                    420,
+                    36,
+                    540,
+                    567
+                ],
+                "area": 63464.828125
+            },
+            {
+                "class": "person",
+                "confidence": 0.9531917572021484,
+                "bbox": [
+                    534,
+                    41,
+                    634,
+                    630
+                ],
+                "area": 58940.4921875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9050474762916565,
+                "bbox": [
+                    333,
+                    25,
+                    420,
+                    293
+                ],
+                "area": 23262.474609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.7444441318511963,
+                "bbox": [
+                    595,
+                    65,
+                    640,
+                    500
+                ],
+                "area": 19567.701171875
+            },
+            {
+                "class": "person",
+                "confidence": 0.4952332079410553,
+                "bbox": [
+                    327,
+                    36,
+                    389,
+                    239
+                ],
+                "area": 12434.5556640625
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.4619878828525543,
+                "bbox": [
+                    287,
+                    235,
+                    422,
+                    629
+                ],
+                "area": 52990.59375
+            },
+            {
+                "class": "person",
+                "confidence": 0.4580129086971283,
+                "bbox": [
+                    372,
+                    21,
+                    429,
+                    229
+                ],
+                "area": 11966.0703125
+            },
+            {
+                "class": "person",
+                "confidence": 0.44677573442459106,
+                "bbox": [
+                    417,
+                    27,
+                    501,
+                    435
+                ],
+                "area": 34359.9375
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.4305104613304138,
+                "bbox": [
+                    350,
+                    482,
+                    433,
+                    636
+                ],
+                "area": 12884.494140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.4094754755496979,
+                "bbox": [
+                    356,
+                    7,
+                    447,
+                    428
+                ],
+                "area": 38014.72265625
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.4075302183628082,
+                "bbox": [
+                    206,
+                    347,
+                    282,
+                    474
+                ],
+                "area": 9648.857421875
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.33230558037757874,
+                "bbox": [
+                    224,
+                    344,
+                    269,
+                    416
+                ],
+                "area": 3151.871826171875
+            },
+            {
+                "class": "person",
+                "confidence": 0.33146247267723083,
+                "bbox": [
+                    576,
+                    150,
+                    639,
+                    624
+                ],
+                "area": 29855.56640625
+            },
+            {
+                "class": "person",
+                "confidence": 0.3095278739929199,
+                "bbox": [
+                    531,
+                    82,
+                    616,
+                    423
+                ],
+                "area": 28907.607421875
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:11.352154",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 84.00940895080566,
+        "total_objects_detected": 18,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9856422543525696,
+                "bbox": [
+                    167,
+                    65,
+                    420,
+                    635
+                ],
+                "area": 144345.296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9834328889846802,
+                "bbox": [
+                    180,
+                    74,
+                    254,
+                    347
+                ],
+                "area": 20201.1796875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9684534072875977,
+                "bbox": [
+                    417,
+                    27,
+                    544,
+                    511
+                ],
+                "area": 61475.8984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9249609708786011,
+                "bbox": [
+                    529,
+                    40,
+                    630,
+                    560
+                ],
+                "area": 52237.01953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.8109990954399109,
+                "bbox": [
+                    328,
+                    27,
+                    393,
+                    249
+                ],
+                "area": 14299.751953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.7775070667266846,
+                "bbox": [
+                    288,
+                    45,
+                    322,
+                    79
+                ],
+                "area": 1125.03857421875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7516589760780334,
+                "bbox": [
+                    569,
+                    69,
+                    638,
+                    627
+                ],
+                "area": 38549.9296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7317190170288086,
+                "bbox": [
+                    459,
+                    18,
+                    605,
+                    558
+                ],
+                "area": 78951.609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.7226879000663757,
+                "bbox": [
+                    598,
+                    51,
+                    640,
+                    476
+                ],
+                "area": 17528.7265625
+            },
+            {
+                "class": "person",
+                "confidence": 0.592288076877594,
+                "bbox": [
+                    51,
+                    78,
+                    162,
+                    408
+                ],
+                "area": 36506.26953125
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.5798304677009583,
+                "bbox": [
+                    193,
+                    347,
+                    280,
+                    470
+                ],
+                "area": 10652.2890625
+            },
+            {
+                "class": "person",
+                "confidence": 0.48299112915992737,
+                "bbox": [
+                    196,
+                    67,
+                    379,
+                    419
+                ],
+                "area": 64212.0703125
+            },
+            {
+                "class": "baseball glove",
+                "confidence": 0.46103522181510925,
+                "bbox": [
+                    136,
+                    339,
+                    290,
+                    494
+                ],
+                "area": 23877.998046875
+            },
+            {
+                "class": "person",
+                "confidence": 0.389348566532135,
+                "bbox": [
+                    332,
+                    18,
+                    429,
+                    388
+                ],
+                "area": 35904.04296875
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.35555994510650635,
+                "bbox": [
+                    442,
+                    106,
+                    491,
+                    200
+                ],
+                "area": 4553.75244140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.3453219532966614,
+                "bbox": [
+                    384,
+                    26,
+                    469,
+                    468
+                ],
+                "area": 37541.9140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.32647383213043213,
+                "bbox": [
+                    531,
+                    92,
+                    610,
+                    372
+                ],
+                "area": 22307.65625
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.30532100796699524,
+                "bbox": [
+                    247,
+                    223,
+                    374,
+                    392
+                ],
+                "area": 21449.11328125
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:20.356211",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 231.43799998797476,
+        "total_objects_detected": 6,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8585242033004761,
+                "bbox": [
+                    140,
+                    65,
+                    421,
+                    639
+                ],
+                "area": 161302.66967411712
+            },
+            {
+                "class": "person",
+                "confidence": 0.7204806804656982,
+                "bbox": [
+                    177,
+                    72,
+                    258,
+                    345
+                ],
+                "area": 22290.548451967537
+            },
+            {
+                "class": "person",
+                "confidence": 0.6578265428543091,
+                "bbox": [
+                    422,
+                    42,
+                    549,
+                    571
+                ],
+                "area": 67467.00248783827
+            },
+            {
+                "class": "person",
+                "confidence": 0.6095686554908752,
+                "bbox": [
+                    573,
+                    56,
+                    639,
+                    638
+                ],
+                "area": 38191.73080474138
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.5511592626571655,
+                "bbox": [
+                    230,
+                    242,
+                    354,
+                    363
+                ],
+                "area": 15011.203233662993
+            },
+            {
+                "class": "person",
+                "confidence": 0.3672841191291809,
+                "bbox": [
+                    597,
+                    58,
+                    639,
+                    496
+                ],
+                "area": 18612.02002130449
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:20.484287",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 95.08442878723145,
+        "total_objects_detected": 18,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9856422543525696,
+                "bbox": [
+                    167,
+                    65,
+                    420,
+                    635
+                ],
+                "area": 144345.296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9834328889846802,
+                "bbox": [
+                    180,
+                    74,
+                    254,
+                    347
+                ],
+                "area": 20201.1796875
+            },
+            {
+                "class": "person",
+                "confidence": 0.9684534072875977,
+                "bbox": [
+                    417,
+                    27,
+                    544,
+                    511
+                ],
+                "area": 61475.8984375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9249609708786011,
+                "bbox": [
+                    529,
+                    40,
+                    630,
+                    560
+                ],
+                "area": 52237.01953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.8109990954399109,
+                "bbox": [
+                    328,
+                    27,
+                    393,
+                    249
+                ],
+                "area": 14299.751953125
+            },
+            {
+                "class": "person",
+                "confidence": 0.7775070667266846,
+                "bbox": [
+                    288,
+                    45,
+                    322,
+                    79
+                ],
+                "area": 1125.03857421875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7516589760780334,
+                "bbox": [
+                    569,
+                    69,
+                    638,
+                    627
+                ],
+                "area": 38549.9296875
+            },
+            {
+                "class": "person",
+                "confidence": 0.7317190170288086,
+                "bbox": [
+                    459,
+                    18,
+                    605,
+                    558
+                ],
+                "area": 78951.609375
+            },
+            {
+                "class": "person",
+                "confidence": 0.7226879000663757,
+                "bbox": [
+                    598,
+                    51,
+                    640,
+                    476
+                ],
+                "area": 17528.7265625
+            },
+            {
+                "class": "person",
+                "confidence": 0.592288076877594,
+                "bbox": [
+                    51,
+                    78,
+                    162,
+                    408
+                ],
+                "area": 36506.26953125
+            },
+            {
+                "class": "carrot",
+                "confidence": 0.5798304677009583,
+                "bbox": [
+                    193,
+                    347,
+                    280,
+                    470
+                ],
+                "area": 10652.2890625
+            },
+            {
+                "class": "person",
+                "confidence": 0.48299112915992737,
+                "bbox": [
+                    196,
+                    67,
+                    379,
+                    419
+                ],
+                "area": 64212.0703125
+            },
+            {
+                "class": "baseball glove",
+                "confidence": 0.46103522181510925,
+                "bbox": [
+                    136,
+                    339,
+                    290,
+                    494
+                ],
+                "area": 23877.998046875
+            },
+            {
+                "class": "person",
+                "confidence": 0.389348566532135,
+                "bbox": [
+                    332,
+                    18,
+                    429,
+                    388
+                ],
+                "area": 35904.04296875
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.35555994510650635,
+                "bbox": [
+                    442,
+                    106,
+                    491,
+                    200
+                ],
+                "area": 4553.75244140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.3453219532966614,
+                "bbox": [
+                    384,
+                    26,
+                    469,
+                    468
+                ],
+                "area": 37541.9140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.32647383213043213,
+                "bbox": [
+                    531,
+                    92,
+                    610,
+                    372
+                ],
+                "area": 22307.65625
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.30532100796699524,
+                "bbox": [
+                    247,
+                    223,
+                    374,
+                    392
+                ],
+                "area": 21449.11328125
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:49.736308",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 231.77199997007847,
+        "total_objects_detected": 5,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9271705746650696,
+                "bbox": [
+                    421,
+                    306,
+                    603,
+                    629
+                ],
+                "area": 58550.100508227944
+            },
+            {
+                "class": "person",
+                "confidence": 0.9100397229194641,
+                "bbox": [
+                    350,
+                    156,
+                    506,
+                    595
+                ],
+                "area": 68754.95060764998
+            },
+            {
+                "class": "person",
+                "confidence": 0.908168375492096,
+                "bbox": [
+                    6,
+                    297,
+                    236,
+                    639
+                ],
+                "area": 78748.54932733811
+            },
+            {
+                "class": "person",
+                "confidence": 0.8415133953094482,
+                "bbox": [
+                    152,
+                    172,
+                    266,
+                    582
+                ],
+                "area": 47113.03039266169
+            },
+            {
+                "class": "chair",
+                "confidence": 0.5760445594787598,
+                "bbox": [
+                    36,
+                    603,
+                    95,
+                    639
+                ],
+                "area": 2154.7383269928396
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:48:49.835308",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 91.99666976928711,
+        "total_objects_detected": 6,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9947161078453064,
+                "bbox": [
+                    151,
+                    168,
+                    280,
+                    607
+                ],
+                "area": 56545.7265625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9945030212402344,
+                "bbox": [
+                    12,
+                    295,
+                    219,
+                    629
+                ],
+                "area": 69222.84375
+            },
+            {
+                "class": "person",
+                "confidence": 0.9911898374557495,
+                "bbox": [
+                    356,
+                    154,
+                    507,
+                    598
+                ],
+                "area": 66680.5703125
+            },
+            {
+                "class": "person",
+                "confidence": 0.987821638584137,
+                "bbox": [
+                    427,
+                    308,
+                    599,
+                    621
+                ],
+                "area": 53901.05859375
+            },
+            {
+                "class": "vase",
+                "confidence": 0.45688992738723755,
+                "bbox": [
+                    337,
+                    393,
+                    359,
+                    437
+                ],
+                "area": 956.3497924804688
+            },
+            {
+                "class": "cup",
+                "confidence": 0.3277934789657593,
+                "bbox": [
+                    476,
+                    365,
+                    533,
+                    439
+                ],
+                "area": 4293.74560546875
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-10T23:49:04.331600",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 262.1536999940872,
+        "total_objects_detected": 7,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.902337908744812,
+                "bbox": [
+                    233,
+                    15,
+                    559,
+                    639
+                ],
+                "area": 203180.93245793134
+            },
+            {
+                "class": "person",
+                "confidence": 0.877711296081543,
+                "bbox": [
+                    29,
+                    89,
+                    243,
+                    639
+                ],
+                "area": 117875.2083371412
+            },
+            {
+                "class": "person",
+                "confidence": 0.5710423588752747,
+                "bbox": [
+                    501,
+                    0,
+                    639,
+                    630
+                ],
+                "area": 86699.59164131433
+            },
+            {
+                "class": "suitcase",
+                "confidence": 0.4710685610771179,
+                "bbox": [
+                    393,
+                    409,
+                    525,
+                    639
+                ],
+                "area": 30394.602314665914
+            },
+            {
+                "class": "person",
+                "confidence": 0.4346562325954437,
+                "bbox": [
+                    421,
+                    0,
+                    638,
+                    638
+                ],
+                "area": 138633.4986094907
+            },
+            {
+                "class": "backpack",
+                "confidence": 0.39487114548683167,
+                "bbox": [
+                    0,
+                    238,
+                    80,
+                    577
+                ],
+                "area": 27381.731566893868
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.3185066878795624,
+                "bbox": [
+                    393,
+                    410,
+                    525,
+                    639
+                ],
+                "area": 30153.751800667495
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:49:04.431607",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.99421310424805,
+        "total_objects_detected": 11,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9924373030662537,
+                "bbox": [
+                    242,
+                    19,
+                    459,
+                    640
+                ],
+                "area": 134813.140625
+            },
+            {
+                "class": "person",
+                "confidence": 0.9763292074203491,
+                "bbox": [
+                    29,
+                    102,
+                    249,
+                    630
+                ],
+                "area": 116157.8359375
+            },
+            {
+                "class": "person",
+                "confidence": 0.8922526836395264,
+                "bbox": [
+                    503,
+                    0,
+                    639,
+                    601
+                ],
+                "area": 82311.3203125
+            },
+            {
+                "class": "handbag",
+                "confidence": 0.7230721116065979,
+                "bbox": [
+                    418,
+                    160,
+                    563,
+                    440
+                ],
+                "area": 40620.4921875
+            },
+            {
+                "class": "person",
+                "confidence": 0.6639930605888367,
+                "bbox": [
+                    90,
+                    51,
+                    369,
+                    636
+                ],
+                "area": 163300.40625
+            },
+            {
+                "class": "person",
+                "confidence": 0.621635377407074,
+                "bbox": [
+                    183,
+                    348,
+                    241,
+                    611
+                ],
+                "area": 15362.287109375
+            },
+            {
+                "class": "person",
+                "confidence": 0.5949854850769043,
+                "bbox": [
+                    0,
+                    225,
+                    92,
+                    634
+                ],
+                "area": 37693.1640625
+            },
+            {
+                "class": "tie",
+                "confidence": 0.4080934524536133,
+                "bbox": [
+                    487,
+                    419,
+                    522,
+                    640
+                ],
+                "area": 7723.07958984375
+            },
+            {
+                "class": "clock",
+                "confidence": 0.4073929786682129,
+                "bbox": [
+                    5,
+                    1,
+                    339,
+                    90
+                ],
+                "area": 29902.19921875
+            },
+            {
+                "class": "tie",
+                "confidence": 0.36908093094825745,
+                "bbox": [
+                    180,
+                    317,
+                    242,
+                    625
+                ],
+                "area": 19043.25
+            },
+            {
+                "class": "person",
+                "confidence": 0.3075985908508301,
+                "bbox": [
+                    423,
+                    29,
+                    610,
+                    628
+                ],
+                "area": 111820.453125
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:50:17.307482",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 253.52579995524138,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.8932661414146423,
+                "bbox": [
+                    352,
+                    123,
+                    498,
+                    458
+                ],
+                "area": 48751.111571609974
+            },
+            {
+                "class": "person",
+                "confidence": 0.5494039058685303,
+                "bbox": [
+                    622,
+                    180,
+                    639,
+                    454
+                ],
+                "area": 4799.038250744343
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:50:17.408484",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.00811386108398,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9990791082382202,
+                "bbox": [
+                    350,
+                    123,
+                    499,
+                    451
+                ],
+                "area": 48926.0234375
+            },
+            {
+                "class": "horse",
+                "confidence": 0.5093759894371033,
+                "bbox": [
+                    169,
+                    276,
+                    345,
+                    443
+                ],
+                "area": 29313.0546875
+            },
+            {
+                "class": "person",
+                "confidence": 0.493715763092041,
+                "bbox": [
+                    169,
+                    213,
+                    234,
+                    336
+                ],
+                "area": 7999.4755859375
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.4361664354801178,
+                "bbox": [
+                    145,
+                    230,
+                    186,
+                    322
+                ],
+                "area": 3752.1650390625
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:50:28.106515",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 262.4699999578297,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9149248003959656,
+                "bbox": [
+                    244,
+                    20,
+                    488,
+                    566
+                ],
+                "area": 133100.69486533105
+            },
+            {
+                "class": "person",
+                "confidence": 0.9107621908187866,
+                "bbox": [
+                    96,
+                    135,
+                    288,
+                    517
+                ],
+                "area": 73066.9215958193
+            },
+            {
+                "class": "person",
+                "confidence": 0.8991919159889221,
+                "bbox": [
+                    0,
+                    226,
+                    97,
+                    477
+                ],
+                "area": 24317.989445775747
+            },
+            {
+                "class": "person",
+                "confidence": 0.8331273794174194,
+                "bbox": [
+                    51,
+                    174,
+                    160,
+                    479
+                ],
+                "area": 33355.579969827086
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:50:28.207821",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 93.30582618713379,
+        "total_objects_detected": 7,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9996306896209717,
+                "bbox": [
+                    231,
+                    37,
+                    489,
+                    541
+                ],
+                "area": 129463.25
+            },
+            {
+                "class": "person",
+                "confidence": 0.9964932799339294,
+                "bbox": [
+                    99,
+                    144,
+                    289,
+                    509
+                ],
+                "area": 69204.0
+            },
+            {
+                "class": "person",
+                "confidence": 0.9924403429031372,
+                "bbox": [
+                    0,
+                    232,
+                    100,
+                    469
+                ],
+                "area": 23841.0703125
+            },
+            {
+                "class": "person",
+                "confidence": 0.9874023795127869,
+                "bbox": [
+                    48,
+                    172,
+                    157,
+                    482
+                ],
+                "area": 33862.8125
+            },
+            {
+                "class": "snowboard",
+                "confidence": 0.4647669196128845,
+                "bbox": [
+                    4,
+                    443,
+                    122,
+                    486
+                ],
+                "area": 5097.39892578125
+            },
+            {
+                "class": "surfboard",
+                "confidence": 0.4173087477684021,
+                "bbox": [
+                    0,
+                    439,
+                    77,
+                    478
+                ],
+                "area": 2969.9677734375
+            },
+            {
+                "class": "snowboard",
+                "confidence": 0.4147275388240814,
+                "bbox": [
+                    1,
+                    441,
+                    77,
+                    478
+                ],
+                "area": 2843.419677734375
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:55:19.008281",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 296.6741999844089,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9149248003959656,
+                "bbox": [
+                    244,
+                    20,
+                    488,
+                    566
+                ],
+                "area": 133100.69486533105
+            },
+            {
+                "class": "person",
+                "confidence": 0.9107621908187866,
+                "bbox": [
+                    96,
+                    135,
+                    288,
+                    517
+                ],
+                "area": 73066.9215958193
+            },
+            {
+                "class": "person",
+                "confidence": 0.8991919159889221,
+                "bbox": [
+                    0,
+                    226,
+                    97,
+                    477
+                ],
+                "area": 24317.989445775747
+            },
+            {
+                "class": "person",
+                "confidence": 0.8331273794174194,
+                "bbox": [
+                    51,
+                    174,
+                    160,
+                    479
+                ],
+                "area": 33355.579969827086
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T23:55:19.114271",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 94.99859809875488,
+        "total_objects_detected": 7,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.9996306896209717,
+                "bbox": [
+                    231,
+                    37,
+                    489,
+                    541
+                ],
+                "area": 129463.25
+            },
+            {
+                "class": "person",
+                "confidence": 0.9964932799339294,
+                "bbox": [
+                    99,
+                    144,
+                    289,
+                    509
+                ],
+                "area": 69204.0
+            },
+            {
+                "class": "person",
+                "confidence": 0.9924403429031372,
+                "bbox": [
+                    0,
+                    232,
+                    100,
+                    469
+                ],
+                "area": 23841.0703125
+            },
+            {
+                "class": "person",
+                "confidence": 0.9874023795127869,
+                "bbox": [
+                    48,
+                    172,
+                    157,
+                    482
+                ],
+                "area": 33862.8125
+            },
+            {
+                "class": "snowboard",
+                "confidence": 0.4647669196128845,
+                "bbox": [
+                    4,
+                    443,
+                    122,
+                    486
+                ],
+                "area": 5097.39892578125
+            },
+            {
+                "class": "surfboard",
+                "confidence": 0.4173087477684021,
+                "bbox": [
+                    0,
+                    439,
+                    77,
+                    478
+                ],
+                "area": 2969.9677734375
+            },
+            {
+                "class": "snowboard",
+                "confidence": 0.4147275388240814,
+                "bbox": [
+                    1,
+                    441,
+                    77,
+                    478
+                ],
+                "area": 2843.419677734375
+            }
+        ],
+        "small_objects_count": 0
+    }
+]

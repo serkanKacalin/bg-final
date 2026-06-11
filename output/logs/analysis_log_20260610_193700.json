@@ -1,0 +1,1181 @@
+[
+    {
+        "timestamp": "2026-06-10T19:37:12.954462",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 65.11549989227206,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:13.621402",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 201.99871063232422,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:13.710403",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.6752000041306,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:13.960638",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 119.92311477661133,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.011628",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.54660007264465,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.140480",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.06831169128418,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.193480",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.67850002925843,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.348479",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.00021743774414,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.397478",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.442099975422025,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.527480",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.00045585632324,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.584480",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.65499989781529,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.718479",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.99776077270508,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.767030",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.59830000065267,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.897067",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.03104591369629,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:14.947462",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.50030006933957,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.076450",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.99170684814453,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.128459",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.77599995676428,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.258713",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.25890159606934,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.308704",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.274900030344725,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.439065",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.36189842224121,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.491324",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.95260002091527,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.623324",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.99981307983398,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.671510",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.59729999303818,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.806502",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 123.99983406066895,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.859502",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.53619999345392,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:15.989674",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.17195129394531,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.042092",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.52899993862957,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.173332",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.22774124145508,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.222346",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.40829995088279,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.351319",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 119.9941635131836,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.399320",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.45579996332526,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.529363",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.03676795959473,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.582371",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.8264001077041,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.712881",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.51749229431152,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.765376",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.784200019203126,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.898370",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.00005149841309,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:16.947371",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.582499996759,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.079371",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.99544906616211,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.130396",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.587300033308566,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.265670",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.86734580993652,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.341401",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.720700048841536,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.471403",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.00744247436523,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.524078",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.64319999329746,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.655892",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.70195579528809,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.709329",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.55440006311983,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.841996",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.60944938659668,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:17.897533",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.87440005503595,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.029149",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.37811088562012,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.082143",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.36000004876405,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.214145",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.00625038146973,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.267139",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 37.19460009597242,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.403139",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.99950218200684,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.454142",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.44019996095449,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.583138",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 119.99940872192383,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.633139",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.50760000851005,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.763140",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.0014820098877,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.812138",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.45739997550845,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:18.945141",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 124.99332427978516,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.000674",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 36.55580000486225,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.130687",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.01538276672363,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.182683",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.45289994124323,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.315683",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.01125717163086,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.367677",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.4738999158144,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.497677",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.98884582519531,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.548678",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.332500003278255,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.679698",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.99838256835938,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.729958",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.74909998476505,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.862924",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.95475196838379,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:19.911956",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.57460005301982,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.047924",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 127.00796127319336,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.104917",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 36.76039993297309,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.240623",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.70624732971191,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.291356",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 36.061600083485246,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.422170",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.64950370788574,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.471301",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.55809992738068,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.604198",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.92947959899902,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.654548",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.70409999135882,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.786503",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.62701988220215,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.840503",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 36.354799987748265,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:20.973505",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.00076675415039,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.024505",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.74480006843805,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.155676",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.17235565185547,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.207690",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.130999982357025,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.340686",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.0031509399414,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.391677",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.7418999299407,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.522684",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.99742889404297,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.571686",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.96640000957996,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.704720",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.03486061096191,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.757678",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.2321999380365,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.898490",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 123.8105297088623,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:21.954555",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.03130003809929,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.088356",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.24531173706055,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.144617",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 37.65970002859831,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.278184",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.55938148498535,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.332032",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 35.86249996442348,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.463036",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.96636199951172,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.519127",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 36.07020003255457,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.654166",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 123.35896492004395,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.709738",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 36.03680001106113,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.841347",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.65625190734863,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:22.891474",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.65419996064156,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.022534",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.0181713104248,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.072536",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.60669994819909,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.203792",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.25563621520996,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.255865",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.4261999707669,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.386866",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.0012435913086,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.438866",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.59139994811267,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.570016",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 122.20478057861328,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.622018",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.85609998460859,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.752861",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 120.8353042602539,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.806865",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.58219999447465,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.942095",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 124.22490119934082,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:23.994110",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.615600015968084,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:24.128096",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 123.0003833770752,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:24.179384",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "768x432",
+        "inference_time_ms": 34.6371999476105,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "person",
+                "confidence": 0.33334848284721375,
+                "bbox": [
+                    291,
+                    378,
+                    461,
+                    432
+                ],
+                "area": 9116.990430925973
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-10T19:37:24.313685",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "768x432",
+        "inference_time_ms": 121.30188941955566,
+        "total_objects_detected": 1,
+        "detections": [
+            {
+                "class": "car",
+                "confidence": 0.9184285998344421,
+                "bbox": [
+                    294,
+                    377,
+                    461,
+                    431
+                ],
+                "area": 

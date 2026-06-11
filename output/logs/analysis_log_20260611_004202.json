@@ -1,0 +1,594 @@
+[
+    {
+        "timestamp": "2026-06-11T00:42:14.765877",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 69.6734000230208,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-11T00:42:15.653872",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 234.99560356140137,
+        "total_objects_detected": 0,
+        "detections": [],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-11T00:42:19.942057",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 74.1355000063777,
+        "total_objects_detected": 2,
+        "detections": [
+            {
+                "class": "car",
+                "confidence": 0.938000500202179,
+                "bbox": [
+                    1,
+                    392,
+                    139,
+                    565
+                ],
+                "area": 23938.400985174812
+            },
+            {
+                "class": "car",
+                "confidence": 0.8739564418792725,
+                "bbox": [
+                    286,
+                    416,
+                    336,
+                    474
+                ],
+                "area": 2945.2924720048904
+            }
+        ],
+        "small_objects_count": 0
+    },
+    {
+        "timestamp": "2026-06-11T00:42:20.060022",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 91.98284149169922,
+        "total_objects_detected": 4,
+        "detections": [
+            {
+                "class": "car",
+                "confidence": 0.9877827763557434,
+                "bbox": [
+                    4,
+                    390,
+                    141,
+                    564
+                ],
+                "area": 23887.484375
+            },
+            {
+                "class": "car",
+                "confidence": 0.9835537672042847,
+                "bbox": [
+                    288,
+                    422,
+                    335,
+                    472
+                ],
+                "area": 2323.61279296875
+            },
+            {
+                "class": "car",
+                "confidence": 0.9000630974769592,
+                "bbox": [
+                    286,
+                    417,
+                    334,
+                    445
+                ],
+                "area": 1344.906005859375
+            },
+            {
+                "class": "stop sign",
+                "confidence": 0.5016086101531982,
+                "bbox": [
+                    445,
+                    341,
+                    460,
+                    365
+                ],
+                "area": 373.7173767089844
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-11T00:42:25.152528",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 257.9235000303015,
+        "total_objects_detected": 3,
+        "detections": [
+            {
+                "class": "car",
+                "confidence": 0.8919069766998291,
+                "bbox": [
+                    276,
+                    430,
+                    336,
+                    512
+                ],
+                "area": 4882.796258091927
+            },
+            {
+                "class": "truck",
+                "confidence": 0.6579553484916687,
+                "bbox": [
+                    338,
+                    424,
+                    368,
+                    468
+                ],
+                "area": 1282.489330329001
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.5833927392959595,
+                "bbox": [
+                    267,
+                    400,
+                    271,
+                    409
+                ],
+                "area": 36.64545738697052
+            }
+        ],
+        "small_objects_count": 1
+    },
+    {
+        "timestamp": "2026-06-11T00:42:25.248528",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 90.00086784362793,
+        "total_objects_detected": 15,
+        "detections": [
+            {
+                "class": "car",
+                "confidence": 0.9949087500572205,
+                "bbox": [
+                    276,
+                    431,
+                    333,
+                    511
+                ],
+                "area": 4579.77783203125
+            },
+            {
+                "class": "car",
+                "confidence": 0.8749193549156189,
+                "bbox": [
+                    263,
+                    436,
+                    279,
+                    459
+                ],
+                "area": 365.0472106933594
+            },
+            {
+                "class": "truck",
+                "confidence": 0.8380204439163208,
+                "bbox": [
+                    338,
+                    424,
+                    368,
+                    468
+                ],
+                "area": 1293.1968994140625
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.7842530012130737,
+                "bbox": [
+                    267,
+                    399,
+                    271,
+                    409
+                ],
+                "area": 43.49481964111328
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.7764502167701721,
+                "bbox": [
+                    254,
+                    423,
+                    259,
+                    433
+                ],
+                "area": 51.12388610839844
+            },
+            {
+                "class": "car",
+                "confidence": 0.7663829922676086,
+                "bbox": [
+                    263,
+                    435,
+                    277,
+                    447
+                ],
+                "area": 170.51564025878906
+            },
+            {
+                "class": "car",
+                "confidence": 0.753024160861969,
+                "bbox": [
+                    264,
+                    447,
+                    279,
+                    462
+                ],
+                "area": 220.97364807128906
+            },
+            {
+                "class": "bus",
+                "confidence": 0.48512938618659973,
+                "bbox": [
+                    339,
+                    423,
+                    367,
+                    468
+                ],
+                "area": 1247.984130859375
+            },
+            {
+                "class": "stop sign",
+                "confidence": 0.43139922618865967,
+                "bbox": [
+                    185,
+                    432,
+                    204,
+                    467
+                ],
+                "area": 665.7586059570312
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.4114218056201935,
+                "bbox": [
+                    252,
+                    424,
+                    256,
+                    433
+                ],
+                "area": 33.5918083190918
+            },
+            {
+                "class": "person",
+                "confidence": 0.4113897383213043,
+                "bbox": [
+                    315,
+                    420,
+                    327,
+                    437
+                ],
+                "area": 208.72100830078125
+            },
+            {
+                "class": "car",
+                "confidence": 0.40637171268463135,
+                "bbox": [
+                    245,
+                    439,
+                    253,
+                    446
+                ],
+                "area": 59.3238525390625
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.3724408447742462,
+                "bbox": [
+                    254,
+                    423,
+                    257,
+                    430
+                ],
+                "area": 25.494489669799805
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.32774102687835693,
+                "bbox": [
+                    296,
+                    401,
+                    300,
+                    413
+                ],
+                "area": 45.97226333618164
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.2966957986354828,
+                "bbox": [
+                    255,
+                    424,
+                    259,
+                    430
+                ],
+                "area": 26.590864181518555
+            }
+        ],
+        "small_objects_count": 12
+    },
+    {
+        "timestamp": "2026-06-11T00:42:33.764654",
+        "image_id": "video_stream",
+        "model_architecture": "YOLOv8",
+        "resolution": "640x640",
+        "inference_time_ms": 387.7742999466136,
+        "total_objects_detected": 6,
+        "detections": [
+            {
+                "class": "clock",
+                "confidence": 0.819084644317627,
+                "bbox": [
+                    512,
+                    179,
+                    550,
+                    240
+                ],
+                "area": 2362.277053296566
+            },
+            {
+                "class": "truck",
+                "confidence": 0.8048403859138489,
+                "bbox": [
+                    472,
+                    455,
+                    531,
+                    505
+                ],
+                "area": 2977.056914269924
+            },
+            {
+                "class": "car",
+                "confidence": 0.6255725622177124,
+                "bbox": [
+                    159,
+                    496,
+                    183,
+                    514
+                ],
+                "area": 440.8545668050647
+            },
+            {
+                "class": "car",
+                "confidence": 0.6000629663467407,
+                "bbox": [
+                    111,
+                    496,
+                    143,
+                    519
+                ],
+                "area": 754.9607899971306
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.4426456689834595,
+                "bbox": [
+                    191,
+                    431,
+                    202,
+                    451
+                ],
+                "area": 221.0245755687356
+            },
+            {
+                "class": "car",
+                "confidence": 0.3733122944831848,
+                "bbox": [
+                    176,
+                    494,
+                    191,
+                    512
+                ],
+                "area": 259.36924451589584
+            }
+        ],
+        "small_objects_count": 4
+    },
+    {
+        "timestamp": "2026-06-11T00:42:33.862652",
+        "image_id": "video_stream",
+        "model_architecture": "Faster R-CNN",
+        "resolution": "640x640",
+        "inference_time_ms": 92.99778938293457,
+        "total_objects_detected": 16,
+        "detections": [
+            {
+                "class": "clock",
+                "confidence": 0.9856899380683899,
+                "bbox": [
+                    511,
+                    178,
+                    550,
+                    241
+                ],
+                "area": 2427.616455078125
+            },
+            {
+                "class": "car",
+                "confidence": 0.9713478684425354,
+                "bbox": [
+                    111,
+                    497,
+                    143,
+                    519
+                ],
+                "area": 711.9866333007812
+            },
+            {
+                "class": "car",
+                "confidence": 0.9491868615150452,
+                "bbox": [
+                    164,
+                    492,
+                    190,
+                    514
+                ],
+                "area": 549.896240234375
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.912798285484314,
+                "bbox": [
+                    305,
+                    271,
+                    312,
+                    303
+                ],
+                "area": 239.72267150878906
+            },
+            {
+                "class": "car",
+                "confidence": 0.850355327129364,
+                "bbox": [
+                    224,
+                    492,
+                    239,
+                    503
+                ],
+                "area": 172.53135681152344
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.7858755588531494,
+                "bbox": [
+                    189,
+                    432,
+                    201,
+                    451
+                ],
+                "area": 221.60916137695312
+            },
+            {
+                "class": "truck",
+                "confidence": 0.75252765417099,
+                "bbox": [
+                    474,
+                    456,
+                    534,
+                    506
+                ],
+                "area": 3004.230224609375
+            },
+            {
+                "class": "car",
+                "confidence": 0.7469958662986755,
+                "bbox": [
+                    175,
+                    493,
+                    191,
+                    512
+                ],
+                "area": 298.9625244140625
+            },
+            {
+                "class": "car",
+                "confidence": 0.7373733520507812,
+                "bbox": [
+                    159,
+                    496,
+                    177,
+                    514
+                ],
+                "area": 308.4762268066406
+            },
+            {
+                "class": "car",
+                "confidence": 0.658374547958374,
+                "bbox": [
+                    243,
+                    491,
+                    258,
+                    503
+                ],
+                "area": 194.65647888183594
+            },
+            {
+                "class": "car",
+                "confidence": 0.6549156904220581,
+                "bbox": [
+                    473,
+                    458,
+                    537,
+                    506
+                ],
+                "area": 3113.580322265625
+            },
+            {
+                "class": "car",
+                "confidence": 0.5747338533401489,
+                "bbox": [
+                    260,
+                    495,
+                    272,
+                    507
+                ],
+                "area": 152.37037658691406
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.5242899060249329,
+                "bbox": [
+                    390,
+                    402,
+                    402,
+                    429
+                ],
+                "area": 316.5106201171875
+            },
+            {
+                "class": "traffic light",
+                "confidence": 0.46390464901924133,
+                "bbox": [
+                    194,
+                    432,
+                    202,
+                    449
+                ],
+                "area": 149.30502319335938
+            },
+            {
+                "class": "car",
+                "confidence": 0.4539619982242584,
+                "bbox": [
+                    190,
+                    488,
+                    205,
+                    509
+                ],
+                "area": 311.0316467285156
+            },
+            {
+                "class": "car",
+                "confidence": 0.2906053066253662,
+                "bbox": [
+                    411,
+                    426,
+                    424,
+                    442
+                ],
+                "area": 202.222412109375
+            }
+        ],
+        "small_objects_count": 13
+    }
+]
